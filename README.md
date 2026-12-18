@@ -169,8 +169,23 @@ Shipped e-commerce platforms and event-driven microservices (Docker, Kubernetes,
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C772%20hrs%2048%20mins-blue?style=flat)
 
+📊 **This Week I Spent My Time On** 
 
- Last Updated on 17/12/2026 22:23:27 UTC
+```text
+🕑︎ Time Zone: Asia/Kolkata
+
+💬 Programming Languages: 
+Markdown                 52 mins             ████████████████████████░   96.62 % 
+Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+
+🔥 Editors: 
+Claude Code              54 mins             █████████████████████████   100.00 % 
+```
+
+
+ Last Updated on 18/12/2026 22:19:14 UTC
 <!--END_SECTION:waka-->
 
 </details>
