@@ -175,17 +175,14 @@ Shipped e-commerce platforms and event-driven microservices (Docker, Kubernetes,
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 24 mins             ███████████████████████░░   92.87 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
-Python                   0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              25 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 20/12/2026 21:52:06 UTC
+ Last Updated on 22/12/2026 00:57:21 UTC
 <!--END_SECTION:waka-->
 
 </details>
