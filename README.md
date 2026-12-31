@@ -167,7 +167,7 @@ Shipped e-commerce platforms and event-driven microservices (Docker, Kubernetes,
 ![Profile Views](https://hits.sh/github.com/ki11e6.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=4c1&extraCount=2846)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C772%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C774%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -175,15 +175,17 @@ Shipped e-commerce platforms and event-driven microservices (Docker, Kubernetes,
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 57 mins             ████████████████████████░   94.98 % 
-JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
+Markdown                 1 hr 10 mins        ███████████████░░░░░░░░░░   60.97 % 
+Other                    42 mins             █████████░░░░░░░░░░░░░░░░   36.42 % 
+JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
 
 🔥 Editors: 
-Claude Code              1 hr                █████████████████████████   100.00 % 
+Claude Code              1 hr 53 mins        ████████████████████████░   97.86 % 
+VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
 ```
 
 
- Last Updated on 30/12/2026 23:54:25 UTC
+ Last Updated on 31/12/2026 23:50:09 UTC
 <!--END_SECTION:waka-->
 
 </details>
